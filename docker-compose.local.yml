@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    networks:
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.${PROJECT_SLUG}.rule=Host(`${DOMAIN}`)"
+      - "traefik.http.routers.${PROJECT_SLUG}.entrypoints=web"
+      - "traefik.http.services.${PROJECT_SLUG}.loadbalancer.server.port=80"
+
+networks:
+  traefik:
+    external: true
+    name: ${TRAEFIK_NETWORK}
