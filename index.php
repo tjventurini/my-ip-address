@@ -29,6 +29,7 @@ if ($raw) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My IP Address</title>
+    <link rel="icon" href="/favicon.ico">
     <style>
         * {
             margin: 0;
