@@ -18,6 +18,12 @@ docker compose up -d --build
 
 The app is served at `http://<DOMAIN>` (default: `http://ip.localhost`).
 
+Domains ending in `.localhost` resolve automatically. For any other domain (e.g. `ip.local`), add a hosts entry first:
+
+```bash
+sudo sh -c 'echo "127.0.0.1 <DOMAIN>" >> /etc/hosts'
+```
+
 ```bash
 docker compose down         # stop
 docker compose logs -f app  # view logs
