@@ -1,2 +1,7 @@
 .env
 docker-compose.yml
+
+# Local agent config, not part of the published repo
+CLAUDE.md
+.mcp.json
+.claude/
