@@ -2,6 +2,8 @@
 
 A minimal PHP web app that displays your public IP address.
 
+**Live:** [ip.venturini.codes](https://ip.venturini.codes)
+
 ---
 
 ## Local setup
